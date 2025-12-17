@@ -1,0 +1,7 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+zuzuforafrica.com	TRUE	/	FALSE	1999999999	__cflb	02DiuH2r6T5i4sjob6QVCZZ79L4uYcDGbYFqbD6Cz1J5A
+zuzuforafrica.com	TRUE	/	FALSE	1999999999	SameSite	None
+.cdn.durable.co	TRUE	/	FALSE	1999999999	__cf_bm	Y7dpAK7tAE8CsqDEaC_5lqjLhOr9d1bSUSv.Ea6cftw-1765935682-1.0.1.1-s0K8iQ0pIKlLODbc8DO3zclM1oBP2zESsQnfd9rwRnZv1SC8xuYnVZes6cLuXLbp9wa83LKQpcOzCxu_xlESDrBnv4JR73PtHcOhBDlkF6w
+cdn.durable.co	TRUE	/	FALSE	1999999999	SameSite	None
+
